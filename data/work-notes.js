@@ -2,6 +2,11 @@
    Add a new entry when a work needs richer interpretation. */
 
 window.WORK_NOTES = {
+    zhao2026slidingtopology: {
+        summary: "Develops a self-consistent field theory for linear-star copolymers with sliding junctions and shows how sliding entropy and packing constraints shape microphase separation.",
+        contribution: "Developed the SCFT formulation for single-component sliding polymers and implemented a new sliding-polymer molecular type in C++ within pscfpp."
+    },
+
     Chen2026Sliding: {
         summary: "Develops SCFT for sliding-topology copolymers in selective solvents, showing how sliding junctions regulate micellization thresholds, interfacial curvature, and morphology selection.",
         contribution: "Developed the SCFT framework for copolymer/homopolymer blends and the theoretical analysis linking sliding topology to micellization and morphology selection."
